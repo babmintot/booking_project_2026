@@ -1,0 +1,15 @@
+fastapi==0.109.0
+uvicorn==0.27.0
+sqlalchemy==2.0.25
+pydantic-settings==2.1.0
+python-multipart==0.0.6
+aiosqlite==0.19.0
+
+# Исправленные версии для совместимости
+passlib==1.7.4
+bcrypt==4.0.1
+
+# Тесты
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
